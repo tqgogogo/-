@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扩展后的HTML页面</title>
+    <!-- 这里集中写CSS样式，也可以外部引入.css文件 -->
+    <style>
+        /* 全局样式：统一页面边距、字体 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+        /* 页面容器：居中显示，限定宽度 */
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        /* 标题样式 */
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        /* 图片样式：自适应宽度，加圆角 */
+        .my-img {
+            width: 100%;
+            max-width: 500px;
+            height: auto; /* 保持图片比例 */
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        /* 段落样式 */
+        p {
+            line-height: 1.8;
+            color: #666;
+            margin: 10px 0;
+        }
+        /* 列表样式 */
+        ul {
+            margin: 15px 0 15px 30px;
+            color: #555;
+        }
+        li {
+            margin: 5px 0;
+        }
+        /* 超链接样式：修改颜色和 hover 效果 */
+        a {
+            color: #3498db;
+            text-decoration: none; /* 去掉下划线 */
+        }
+        a:hover {
+            color: #2980b9;
+            text-decoration: underline; /* 鼠标悬浮加下划线 */
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面容器：把所有内容包起来，方便统一控制 -->
+    <div class="container">
+        <!-- 1. 标题标签（h1-h6，级别递减） -->
+        <h1>我的小宝</h1>
+        <h2>宋欣洁</h2>
+
+        <!-- 2. 段落标签 -->
+        <p>大家好，这是我的小宝宋欣洁，
+           她是我生命中最重要的人。她聪明、可爱、善良，总是带给我无尽的快乐和温暖。
+           无论是在学习上还是生活中，她都表现得非常出色，我为她感到骄傲！
+        </p>
+
+        <!-- 3. 图片标签（核心：src填图片地址，alt是图片加载失败时的提示） -->
+        <img src="美照.jpg" alt="小宝图片" class="my-img">
+        <!-- 说明：
+             - src可以填本地图片路径（如：./images/photo.jpg，需确保文件存在）
+             - 也可以填网络图片地址（如上例，picsum.photos是免费的示例图片网站）
+        -->
+
+        <!-- 4. 列表标签（无序列表ul + 列表项li） -->
+        <h3>她的爱好</h3>
+        <ul>
+            <li>吃饭（木桶饭、牛肉火锅、虾...）</li>
+        <img src="吃饭.jpg" alt="小宝图片" class="my-img">
+            <li>睡觉</li>
+        <img src="睡觉.jpg" alt="小宝图片" class="my-img">
+            <li>打游戏</li>
+        <img src="打游戏.jpg" alt="小宝图片" class="my-img">
+            <li>发癫</li>
+        <img src="搞怪.jpg" alt="图片" class="my-img">
+        
+        </ul>
+
+        <!-- 5. 超链接标签（a标签，href填跳转地址） -->
+        <h3>抖音链接</h3>
+        <a href="https://www.douyin.com/user/MS4wLjABAAAAJ_NXfJZGcaleXP0xVkf6oF96SZ0qWA7YPeCQbL7JNhA?from_tab_name=main&is_search=1&list_name=fans&nt=0" target="_blank">啵凹包女士</a>
+
+    </div>
+</body>
+</html>
